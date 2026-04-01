@@ -1,0 +1,16 @@
+{
+  "name": "inventorytracker",
+  "version": "1.0.0",
+  "description": "This prohect is for Inventory Tracker",
+  "license": "ISC",
+  "author": "Shanu Priya",
+  "type": "commonjs",
+  "main": "main.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
