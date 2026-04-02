@@ -10,12 +10,12 @@ export class Product {
         this.name = name;
         this.price = price;
     }
-    displayDetails():string{
-        return `${this.sku} ${this.name} ${this.price}`;
+    displayDetails(){
+        console.log(`SKU Number: ${this.sku}\nProduct Name: ${this.name}\nPrice: ${this.price}`);
     }
 
-    getPriceWithTax():number{
-        return calculateTax(this, 5);
+    getPriceWithTax():string{
+        return `Product price with Tax: $${calculateTax(this, 5)}`;
     }
 }
 

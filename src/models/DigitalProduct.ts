@@ -9,10 +9,10 @@ export class DigitalProduct extends Product{
        
     }
     //no tax for digital products
-    getPriceWithTax():number{
-        return this.price;
+    getPriceWithTax():string{
+        return `Product with 0 tax: $${this.price}`;
     }
-
+    
     getFileSize():string{
         return `${this.fileSize} MB`;
     }

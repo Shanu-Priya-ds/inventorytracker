@@ -1,16 +1,17 @@
 import { Product } from "./Product.js";
 import { calculateTax } from "../utils/taxCalculator.js";
 
-class PhysicalProduct extends Product{
+export class PhysicalProduct extends Product{
     weight:number;
-
-
-    constructor(sku: string, name: string, price: number, weight:number){
+    tax:number=0;
+    
+    constructor(sku: string, name: string, price: number, weight:number,tax:number){
         super(sku, name, price);
         this.weight = weight;
+        this.tax = tax;
     }
-    getPriceWithTax(): number {
-        return calculateTax(this, 10);
+    getPriceWithTax(): string {
+        return `Product price With ${this.tax}% tax: $${calculateTax(this,this.tax)}`;
     }
     
     // return the formatted weight
