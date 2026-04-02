@@ -8,8 +8,12 @@ export class DigitalProduct extends Product{
         this.fileSize = fileSize;
        
     }
+    //no tax for digital products
     getPriceWithTax():number{
         return this.price;
     }
 
+    getFileSize():string{
+        return `${this.fileSize} MB`;
+    }
 }
