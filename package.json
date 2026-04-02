@@ -4,7 +4,7 @@
   "description": "This prohect is for Inventory Tracker",
   "license": "ISC",
   "author": "Shanu Priya",
-  "type": "commonjs",
+  "type": "module",
   "main": "main.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
