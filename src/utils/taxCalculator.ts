@@ -1,7 +1,10 @@
 import { Product } from "../models/Product.js";
 
-export function calculateTax(product:Product, taxPercentage:number):number{
-    let priceIncludingTax = (product.getPrice()*(taxPercentage/100)) + product.getPrice();
-    
-    return priceIncludingTax;
+
+export function calculateProductTax(product: Product, taxPercentage: number): number {
+    return calculateTax(product.getPrice(),taxPercentage);
+}
+
+function calculateTax(price:number,taxPercentage:number):number{
+    return (price * (taxPercentage / 100)) ;
 }

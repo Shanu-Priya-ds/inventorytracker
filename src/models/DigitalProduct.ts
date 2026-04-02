@@ -1,19 +1,19 @@
 import { Product } from "./Product.js";
 
-export class DigitalProduct extends Product{
-    fileSize:number;
+export class DigitalProduct extends Product {
+    fileSize: number;
 
-    constructor(sku: string, name: string, price: number, fileSize: number){
+    constructor(sku: string, name: string, price: number, fileSize: number) {
         super(sku, name, price);
         this.fileSize = fileSize;
-       
+        this.tax = 0;
     }
     //no tax for digital products
-    getPriceWithTax():string{
-        return `Product with 0 tax: $${this.getPrice()}`;
+    getPriceWithTax(): number {
+        return this.getPrice();
     }
-    
-    getFileSize():string{
+
+    getFileSize(): string {
         return `${this.fileSize} MB`;
     }
 }
